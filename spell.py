@@ -1,2 +1,3 @@
-power = 10
+
+power = 777
 print(f"Сила: {power}")
